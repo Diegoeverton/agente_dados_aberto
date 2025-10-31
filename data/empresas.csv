@@ -1,0 +1,151 @@
+id_empresa,nome,cnpj,telefone,endereco,ramo
+EMP0001,Moreira,81.239.706/0001-02,+55 61 9012 8469,"Viaduto de Duarte, 61, Grajaú, 92181-914 Caldeira da Mata / AL",Saúde
+EMP0002,Gomes,17.896.523/0001-60,+55 51 0060 5577,"Quadra Cecilia Pimenta, 5, Conjunto Capitão Eduardo, 30998845 Guerra / AM",Transporte
+EMP0003,Fernandes,13.087.465/0001-73,+55 (011) 2094-1410,"Vila Moura, 50, Salgado Filho, 18958-714 da Rosa de Guerra / MG",Transporte
+EMP0004,Novaes,71.528.940/0001-04,(031) 6571-4924,"Vila da Conceição, 971, Independência, 27423-958 Dias / MT",Fornecimento de Alimentos
+EMP0005,Casa Grande,01.657.342/0001-41,21 7332-2054,"Favela de Pereira, 42, São Marcos, 11168804 Cardoso Paulista / TO",Consultoria
+EMP0006,Rocha Pinto e Filhos,15.874.203/0001-84,+55 (084) 1302-1281,"Ladeira de Garcia, 53, Confisco, 46227-247 Melo de da Paz / SE",Construção
+EMP0007,Sales,97.836.502/0001-99,+55 84 9343-7250,"Praça Ana Laura Andrade, 78, Cachoeirinha, 38402355 Monteiro de Abreu / RJ",Serviços Gerais
+EMP0008,da Rocha S.A.,35.021.794/0001-54,+55 11 4612 7403,"Avenida Aragão, 9, Vila São Francisco, 71857-387 Aparecida / AC",Saúde
+EMP0009,Almeida,81.964.732/0001-01,+55 (071) 6798 3186,"Conjunto de Costela, 5, Prado, 43851-986 Farias / DF",Serviços Gerais
+EMP0010,Albuquerque,76.203.148/0001-95,0300 565 6506,"Sítio de Nascimento, 69, Conjunto Celso Machado, 77914434 Marques / AC",Tecnologia
+EMP0011,Correia - ME,43.821.607/0001-45,61 1678-9393,"Travessa Aylla Casa Grande, 94, Vila Antena, 58054-101 Moreira do Sul / SP",Construção
+EMP0012,Novaes,75.201.934/0001-90,84 0481 0564,"Via Silveira, 44, João Alfredo, 02566468 da Rosa / AC",Serviços Gerais
+EMP0013,Sá,31.796.480/0001-72,(051) 5602 5874,"Feira de Peixoto, Ipiranga, 40861-529 Rios de Campos / RO",Construção
+EMP0014,Campos,80.249.563/0001-57,+55 (061) 2240-6503,"Feira de Lopes, 1, Conjunto Novo Dom Bosco, 75783552 Monteiro / AL",Transporte
+EMP0015,Guerra S.A.,45.628.370/0001-06,(061) 2592-5254,"Sítio Rios, 7, Jardim Felicidade, 60621-730 Souza / CE",Construção
+EMP0016,Freitas Barbosa - EI,04.953.726/0001-08,+55 81 3224-6912,"Jardim de das Neves, 4, Cinquentenário, 86061439 Porto / RR",Construção
+EMP0017,Araújo da Paz - ME,95.316.204/0001-42,+55 61 2637-0952,"Área Montenegro, 5, Tres Marias, 06669-668 Fonseca Verde / TO",Serviços Gerais
+EMP0018,Andrade,60.935.741/0001-96,(021) 6362-7132,"Rodovia de Machado, 8, Araguaia, 97605-831 Santos / RR",Consultoria
+EMP0019,Pereira Freitas - ME,25.937.048/0001-51,+55 21 2469 8643,"Loteamento Isabela Leão, Lourdes, 17792-782 Novaes / RN",Transporte
+EMP0020,Porto,17.093.286/0001-08,0900 835 7952,"Favela Leonardo Machado, 50, Granja De Freitas, 66801715 Porto do Galho / PI",Fornecimento de Alimentos
+EMP0021,Cavalcanti S.A.,43.209.715/0001-61,(011) 2509-0037,"Sítio Emanuella Cardoso, 49, Alto Vera Cruz, 05241-884 Camargo / PA",Tecnologia
+EMP0022,Alves,84.263.901/0001-66,(081) 8255-3791,"Lagoa Mariane Cavalcanti, 56, Conjunto Providencia, 40707961 Duarte Verde / CE",Fornecimento de Alimentos
+EMP0023,da Rocha,24.750.968/0001-01,+55 (084) 3250 9869,"Praia Caldeira, Boa Viagem, 41129-590 da Cruz / PB",Fornecimento de Alimentos
+EMP0024,Rocha S.A.,23.947.815/0001-88,11 6950 1947,"Vila Vargas, 38, Vila São Geraldo, 11399-787 da Rocha do Campo / GO",Saúde
+EMP0025,Andrade - ME,36.057.219/0001-74,+55 (061) 4780 0429,"Ladeira Araújo, 644, Vila Pinho, 63110571 Oliveira das Flores / AC",Transporte
+EMP0026,Jesus,21.480.936/0001-37,(061) 0861-1166,"Condomínio Rios, 489, Marçola, 17738397 da Rocha / PI",Saúde
+EMP0027,Pinto,09.452.718/0001-93,+55 (031) 7745 6342,"Condomínio Pereira, 4, Nossa Senhora Da Conceição, 82027895 Campos da Mata / MA",Consultoria
+EMP0028,da Cruz,04.196.582/0001-84,+55 (071) 3232-7925,"Vereda Ana Julia Brito, 29, Vila Primeiro De Maio, 74058850 Cardoso de das Neves / MS",Fornecimento de Alimentos
+EMP0029,da Mata,82.937.564/0001-10,(061) 0970 7583,"Rua de Sá, 899, Guaratã, 89533-198 Peixoto de Vargas / PR",Fornecimento de Alimentos
+EMP0030,Costa - EI,31.745.296/0001-01,(021) 0808 4120,"Praça Maria Julia Lopes, 3, Vila Sumaré, 95942-146 Cardoso de Câmara / ES",Tecnologia
+EMP0031,Souza Aparecida Ltda.,95.234.018/0001-64,(081) 0027 4558,"Praia Valentim Fogaça, Eymard, 06513-540 da Luz / GO",Tecnologia
+EMP0032,Sousa,83.109.627/0001-02,+55 (011) 3048-5065,"Ladeira Pacheco, 37, Conjunto Floramar, 73626923 da Cruz do Galho / RO",Construção
+EMP0033,Lopes,95.714.026/0001-08,0300 638 5051,"Largo Cunha, 959, Distrito Industrial Do Jatoba, 47401-218 Lopes de Fonseca / MS",Tecnologia
+EMP0034,Sá,49.620.751/0001-08,+55 71 4538 8918,"Largo Barros, 69, Camargos, 06675-713 das Neves da Praia / PR",Consultoria
+EMP0035,Moura da Cunha Ltda.,92.035.146/0001-90,31 2684 3653,"Parque Silva, 898, Salgado Filho, 60092-384 Sá de Rezende / ES",Tecnologia
+EMP0036,Nogueira S.A.,12.938.704/0001-99,(081) 1483-1033,"Lagoa de Jesus, 7, São Vicente, 23075-119 Guerra Verde / DF",Transporte
+EMP0037,Guerra,80.617.342/0001-94,(021) 6328 0966,"Recanto de Souza, 51, Nova Floresta, 49139529 Souza do Galho / RO",Serviços Gerais
+EMP0038,da Cruz,10.625.349/0001-72,0300-080-1700,"Aeroporto de Martins, 4, Vila Ecológica, 22836579 da Paz / MS",Construção
+EMP0039,Pereira,53.819.702/0001-68,(071) 1408-9623,"Lago Sabrina Machado, 154, Vila Mangueiras, 85037870 Martins do Amparo / GO",Transporte
+EMP0040,da Conceição - ME,10.263.894/0001-66,(011) 6604 3726,"Lago Leão, 36, Conjunto Jatoba, 00956047 Cunha de Barbosa / AM",Construção
+EMP0041,Silva,20.785.961/0001-66,+55 81 3857-1076,"Conjunto Rodrigues, 4, Renascença, 33029227 da Luz / RS",Transporte
+EMP0042,Santos,68.104.592/0001-25,+55 (084) 3150-3491,"Jardim Maitê Sousa, João Pinheiro, 08723740 Pinto / CE",Construção
+EMP0043,Guerra,93.716.508/0001-71,51 2501 5793,"Rodovia de Mendonça, 52, Maria Helena, 94219672 Almeida / PB",Tecnologia
+EMP0044,Almeida,53.806.124/0001-25,(071) 2343-2869,"Favela Machado, 974, Vila Califórnia, 29760-472 Oliveira / CE",Tecnologia
+EMP0045,Nunes,62.753.890/0001-60,+55 (084) 1326-5726,"Avenida de Cirino, 4, Petropolis, 86466-379 Rodrigues Verde / AP",Construção
+EMP0046,Novaes,41.529.703/0001-99,0300 919 3759,"Condomínio da Cunha, 584, Coração Eucarístico, 37521320 Rocha das Pedras / PE",Fornecimento de Alimentos
+EMP0047,Rodrigues,36.928.410/0001-44,+55 (051) 5081-5337,"Pátio Costa, 84, Vila Antena Montanhês, 90007-710 Silva da Praia / GO",Consultoria
+EMP0048,da Rosa Vieira Ltda.,71.834.562/0001-89,+55 11 5487 9617,"Vale Campos, 2, Vila Madre Gertrudes 1ª Seção, 23428461 Silveira de Minas / RR",Tecnologia
+EMP0049,Abreu - EI,89.504.237/0001-13,0900 749 7853,"Travessa Freitas, 74, Bela Vitoria, 20485-183 Silva do Sul / RN",Construção
+EMP0050,da Rocha,65.492.071/0001-02,+55 41 8862-9194,"Rodovia Breno da Costa, 5, Vila Copasa, 97091240 Almeida / PA",Tecnologia
+EMP0051,Lopes,69.012.873/0001-10,+55 71 1285-9587,"Avenida de Ferreira, 8, Vila Das Oliveiras, 49232-441 da Cunha do Amparo / AL",Saúde
+EMP0052,Costela Caldeira - ME,94.860.572/0001-94,+55 61 4329 2734,"Travessa Cauê Abreu, 77, Vila Ecológica, 05165-796 Marques de Pires / ES",Construção
+EMP0053,Mendonça,20.149.637/0001-51,+55 81 4584-8304,"Distrito Clarice Cardoso, 71, Inconfidência, 85987-506 Duarte / RO",Saúde
+EMP0054,Rios,57.406.831/0001-85,+55 81 9467 1673,"Largo Maria Vitória da Luz, 13, Lorena, 87889948 Vargas de Goiás / AM",Saúde
+EMP0055,Ferreira,10.236.895/0001-11,+55 84 9613 6835,"Feira de Lima, 70, Zilah Sposito, 97263497 Moraes / MA",Serviços Gerais
+EMP0056,Gonçalves - EI,38.069.472/0001-73,81 2365 3281,"Chácara Leão, 954, Centro, 93182287 Cirino do Sul / BA",Serviços Gerais
+EMP0057,Novais Ltda.,65.782.143/0001-48,+55 51 9888 6422,"Campo Sophie da Costa, 2, Teixeira Dias, 44503674 Nascimento / PE",Serviços Gerais
+EMP0058,Oliveira - EI,64.178.203/0001-55,+55 71 9704 2218,"Estrada de Vargas, 217, São Gonçalo, 39906787 Carvalho da Serra / PB",Tecnologia
+EMP0059,da Cruz e Filhos,07.139.465/0001-77,0300 848 7077,"Esplanada de Cavalcante, 255, Grajaú, 15239327 Fonseca de Cavalcante / AL",Fornecimento de Alimentos
+EMP0060,Teixeira Souza S/A,84.530.196/0001-16,+55 11 4866 9283,"Passarela de Aparecida, Outro, 46814-601 Silveira do Galho / ES",Serviços Gerais
+EMP0061,Costa,93.175.260/0001-89,31 3500-4362,"Colônia Caio Albuquerque, 76, Tupi B, 41221154 Rios / TO",Consultoria
+EMP0062,Moura,21.876.954/0001-32,(021) 2000 2760,"Residencial Isabel Sampaio, 500, Marmiteiros, 63728-111 Guerra da Serra / MG",Construção
+EMP0063,Pimenta,50.182.963/0001-21,+55 41 5786 1094,"Estrada de Peixoto, 5, Alto Das Antenas, 28692506 Mendes / CE",Construção
+EMP0064,Gomes Jesus S.A.,26.859.701/0001-74,+55 31 9261 0778,"Campo Silva, 5, Vila Nova Cachoeirinha 1ª Seção, 91585096 Caldeira de Goiás / CE",Fornecimento de Alimentos
+EMP0065,Cavalcanti,27.158.640/0001-80,31 3594-9352,"Jardim Machado, 99, São Benedito, 69753-268 Vargas / MG",Consultoria
+EMP0066,Carvalho,48.195.267/0001-08,41 8815 1357,"Núcleo Sousa, 28, Primeiro De Maio, 34672822 Gomes / DF",Fornecimento de Alimentos
+EMP0067,Araújo - ME,52.679.810/0001-10,+55 84 5333-0354,"Alameda Camargo, 302, Vista Alegre, 27303-805 Abreu do Amparo / AM",Saúde
+EMP0068,da Rocha,37.129.806/0001-94,+55 31 8730 1932,"Núcleo Ramos, 5, João Pinheiro, 87265873 Campos / SC",Fornecimento de Alimentos
+EMP0069,Leão S.A.,19.260.783/0001-70,+55 (071) 9984-8834,"Chácara Juliana Macedo, 2, Álvaro Camargos, 08820333 da Rosa / MA",Construção
+EMP0070,Novaes,79.341.028/0001-42,(031) 7252-1762,"Praça Vitória Camargo, Aparecida 7ª Seção, 17833-101 Fonseca do Campo / RO",Fornecimento de Alimentos
+EMP0071,da Mata,96.134.705/0001-70,+55 84 0388-5322,"Vale Josué Fernandes, 40, Cônego Pinheiro 1ª Seção, 49657-811 Moraes / AC",Fornecimento de Alimentos
+EMP0072,Rocha,62.185.943/0001-93,61 7001 4253,"Condomínio Nogueira, 50, Europa, 22479507 Farias das Flores / DF",Fornecimento de Alimentos
+EMP0073,Sales,38.610.459/0001-80,+55 71 9121 6034,"Vereda Campos, Dom Bosco, 81930-970 Nascimento / BA",Fornecimento de Alimentos
+EMP0074,Fonseca,96.205.173/0001-15,+55 84 1613 5908,"Fazenda Eloá Vieira, 17, Alto Vera Cruz, 09908487 Barros do Sul / PA",Consultoria
+EMP0075,Ferreira e Filhos,85.496.231/0001-90,+55 21 9683-0330,"Chácara Ramos, 2, Cabana Do Pai Tomás, 29559315 Fonseca / RJ",Fornecimento de Alimentos
+EMP0076,Azevedo,90.428.536/0001-03,0800 232 6606,"Condomínio Vinícius Guerra, 31, São Geraldo, 49272-443 Vasconcelos de Silveira / RR",Consultoria
+EMP0077,Cirino,49.856.702/0001-60,+55 71 8490-9797,"Condomínio Macedo, Custodinha, 14107-610 Moreira / TO",Tecnologia
+EMP0078,Montenegro,21.476.089/0001-37,71 2781-0043,"Trecho de Aragão, Dom Joaquim, 07077-307 Nascimento / AP",Tecnologia
+EMP0079,Oliveira,59.648.370/0001-82,(051) 1227-5771,"Travessa Theo Sampaio, 5, Minaslandia, 36682991 Cavalcante / PB",Consultoria
+EMP0080,da Luz,57.896.012/0001-63,41 8313-4825,"Praia Rezende, 304, Vila São João Batista, 54847842 Melo do Campo / PR",Saúde
+EMP0081,Costela,78.236.509/0001-25,+55 (051) 8720 9870,"Residencial Pastor, 39, Conjunto São Francisco De Assis, 83117-172 Casa Grande de Leão / SP",Fornecimento de Alimentos
+EMP0082,Porto,46.378.150/0001-34,+55 (031) 0398 9995,"Feira Maria Julia Pires, 2, Boa Vista, 54423944 Rocha de Pacheco / SP",Saúde
+EMP0083,Mendes Ltda.,10.294.685/0001-80,(011) 6270 3143,"Viela Emanuelly Sales, 40, Jonas Veiga, 35231-817 Montenegro / TO",Transporte
+EMP0084,Ramos Ltda.,63.478.059/0001-00,+55 (081) 5201-8396,"Área da Mata, 75, Canadá, 23000934 Siqueira / MA",Consultoria
+EMP0085,da Luz Cardoso S.A.,03.684.572/0001-25,+55 (041) 9430 6658,"Passarela Araújo, Santa Margarida, 89615-256 Ferreira / DF",Transporte
+EMP0086,Rodrigues - ME,21.970.384/0001-45,+55 71 8446-3265,"Ladeira Freitas, 925, Ernesto Nascimento, 90527-791 Cavalcanti / MS",Serviços Gerais
+EMP0087,Rocha - EI,06.782.543/0001-94,+55 (021) 6695 3418,"Aeroporto de Guerra, 74, Beira Linha, 51514146 Correia de Teixeira / MS",Serviços Gerais
+EMP0088,Araújo,93.485.071/0001-02,21 0871-8705,"Via de Moura, 104, Marilandia, 72742004 Pastor de Câmara / MS",Saúde
+EMP0089,Freitas S/A,70.568.219/0001-77,+55 (031) 9982 0762,"Ladeira Pietro Santos, São Cristóvão, 60830530 Caldeira / AP",Saúde
+EMP0090,Nogueira e Filhos,14.280.379/0001-45,0500 278 1903,"Loteamento Sofia Macedo, 7, Vila Real 2ª Seção, 84228-181 Montenegro / AL",Consultoria
+EMP0091,Farias,39.186.047/0001-27,+55 61 9015 8430,"Sítio Cirino, 113, Dom Cabral, 55490437 Peixoto do Sul / SE",Fornecimento de Alimentos
+EMP0092,Peixoto Mendes - EI,94.387.560/0001-94,+55 31 4939-3037,"Estação Martins, Canaa, 91178-906 Pires da Prata / BA",Fornecimento de Alimentos
+EMP0093,Andrade Leão Ltda.,40.972.561/0001-77,+55 (021) 1141-3383,"Setor Rhavi Garcia, 21, Grajaú, 96164405 Vasconcelos de Minas / DF",Tecnologia
+EMP0094,Fogaça S/A,65.371.804/0001-42,0500-166-4768,"Rodovia Arthur Gabriel Vieira, 37, Ernesto Nascimento, 04270-672 Rezende dos Dourados / PR",Transporte
+EMP0095,Cunha Sales S.A.,29.360.841/0001-91,0500-655-6167,"Parque Ian Carvalho, 87, Vila Jardim Montanhes, 21088-504 Cavalcante de Goiás / PE",Consultoria
+EMP0096,Almeida Nascimento S.A.,38.469.017/0001-65,0500-779-0345,"Parque de Guerra, 41, Vila Maloca, 77701-211 Fernandes / AM",Consultoria
+EMP0097,Garcia,89.215.046/0001-31,(031) 5729-5961,"Travessa Diego Ferreira, 68, Copacabana, 47769-713 Azevedo das Pedras / DF",Fornecimento de Alimentos
+EMP0098,Fonseca Silveira - EI,27.596.843/0001-59,+55 (051) 5010 0225,"Pátio Vinícius Silva, 38, Marajó, 96425777 Macedo / DF",Construção
+EMP0099,Santos Aparecida Ltda.,46.398.107/0001-30,41 2603 6743,"Residencial Murilo Monteiro, 87, Horto, 45309899 Sousa / AC",Tecnologia
+EMP0100,das Neves - EI,83.794.056/0001-92,(011) 2281 8265,"Morro Costela, 15, Buritis, 30733-557 Fogaça / AM",Serviços Gerais
+EMP0101,Dias,20.987.564/0001-77,+55 11 9038 5888,"Campo Leão, 8, Senhor Dos Passos, 70093-308 Souza de Minas / MA",Construção
+EMP0102,Leão,78.054.693/0001-92,+55 (041) 6519-2304,"Ladeira Laura da Rosa, 92, Maria Virgínia, 52119649 Rocha / PI",Serviços Gerais
+EMP0103,Borges Câmara - EI,68.412.079/0001-00,+55 (084) 7943-9891,"Jardim de Marques, 52, Marçola, 95162357 Caldeira / SE",Construção
+EMP0104,das Neves,45.280.936/0001-51,0500 004 7919,"Viaduto de Montenegro, 63, Vila Madre Gertrudes 2ª Seção, 79031521 Montenegro / RJ",Transporte
+EMP0105,da Costa - EI,91.846.372/0001-99,(041) 6828 9048,"Lagoa Borges, 12, Delta, 85881-515 Sousa / ES",Consultoria
+EMP0106,da Cunha,54.263.817/0001-81,+55 (021) 9681 7804,"Praia de da Conceição, São Gabriel, 10243424 Azevedo / PI",Transporte
+EMP0107,Castro,28.076.594/0001-33,+55 (061) 9218-8727,"Praça de da Mota, 5, Cidade Jardim, 13286-709 da Cunha / MS",Fornecimento de Alimentos
+EMP0108,Gonçalves Cassiano - ME,50.476.319/0001-66,(011) 2809 2349,"Condomínio de Abreu, 3, Coração Eucarístico, 24624490 Cassiano / TO",Transporte
+EMP0109,da Conceição,90.843.162/0001-84,21 6685 4065,"Viela Santos, Coração Eucarístico, 85327-022 da Rocha / SP",Transporte
+EMP0110,da Cruz Ribeiro e Filhos,96.504.217/0001-08,61 9141 3959,"Esplanada Vieira, 6, Saudade, 96131-335 Teixeira Alegre / SC",Tecnologia
+EMP0111,Macedo,29.760.581/0001-41,(051) 2921-6988,"Rodovia Enrico da Paz, 6, Tres Marias, 07288-546 Casa Grande de Goiás / SE",Tecnologia
+EMP0112,Casa Grande S/A,62.754.983/0001-09,+55 (084) 3686 8791,"Pátio de Cavalcante, 21, São Jorge 3ª Seção, 82943084 Guerra / PR",Transporte
+EMP0113,Oliveira,49.715.386/0001-07,51 6111 2512,"Recanto Asafe Caldeira, 17, Vila Maloca, 64779-229 Duarte / PA",Serviços Gerais
+EMP0114,Araújo,09.832.715/0001-85,+55 (031) 0721-3065,"Estrada Amanda da Mota, 99, Santa Maria, 27764838 da Luz / RO",Saúde
+EMP0115,Cavalcanti S.A.,06.329.418/0001-23,11 2134-0858,"Esplanada Luiz Fernando Correia, 7, Vila Das Oliveiras, 95783807 da Mata de Goiás / MA",Construção
+EMP0116,da Mota,30.942.675/0001-10,+55 (021) 6337 1080,"Vale Porto, Mineirão, 99140993 Pimenta de das Neves / AC",Tecnologia
+EMP0117,Andrade Machado S.A.,24.385.067/0001-50,+55 31 5363-8421,"Vila de da Rosa, 743, Vila Suzana Primeira Seção, 15732611 Santos do Sul / AM",Tecnologia
+EMP0118,Novais,07.485.169/0001-28,(071) 3618-6947,"Quadra Antônio Silveira, 6, Vila Copasa, 56849868 Ramos Alegre / SP",Construção
+EMP0119,Vargas,35.908.172/0001-42,+55 61 9397 6931,"Alameda Silveira, 29, Vila Engenho Nogueira, 80038-490 Sales / AL",Consultoria
+EMP0120,Nogueira S.A.,76.210.485/0001-00,+55 31 8149 6998,"Travessa Sofia Pinto, 97, Lagoinha Leblon, 29785-533 Pires / RS",Serviços Gerais
+EMP0121,Albuquerque,18.450.639/0001-34,(031) 3788 2106,"Parque de Caldeira, 925, Vila Real 2ª Seção, 92343942 Aragão de Campos / AP",Transporte
+EMP0122,Gonçalves Vieira Ltda.,74.368.015/0001-43,+55 51 0275 2535,"Alameda Andrade, 88, Ipiranga, 05371-255 Fernandes da Prata / RJ",Fornecimento de Alimentos
+EMP0123,Azevedo,06.597.148/0001-31,+55 21 7188-3639,"Morro de da Mata, 859, Bairro Das Indústrias Ii, 21012-978 Mendonça / ES",Construção
+EMP0124,da Rosa Ramos - EI,20.419.675/0001-87,+55 (084) 9517-8830,"Via Diego Moraes, 90, São Marcos, 71474703 Monteiro da Prata / AL",Saúde
+EMP0125,Monteiro,26.710.954/0001-81,+55 (051) 7212 1010,"Condomínio Cecília Moura, 12, Conjunto Minas Caixa, 41727863 da Cruz / SP",Consultoria
+EMP0126,Nogueira,48.376.921/0001-80,+55 84 2888 4099,"Parque Moura, 82, Campo Alegre, 65619-351 da Mata dos Dourados / PE",Construção
+EMP0127,Mendes,69.201.378/0001-50,(081) 6823 4901,"Via Albuquerque, 75, Dona Clara, 14494258 Barros de Pereira / RN",Fornecimento de Alimentos
+EMP0128,Macedo,13.765.904/0001-50,+55 81 5155 2637,"Sítio Oliveira, 937, Vila Da Paz, 88575316 Freitas do Norte / PB",Transporte
+EMP0129,Santos - EI,27.369.548/0001-60,+55 (081) 6947 4001,"Área Bernardo Melo, 3, Barroca, 58016-616 Cavalcante / GO",Saúde
+EMP0130,Gonçalves,40.739.286/0001-46,+55 (084) 4021 0685,"Avenida Martins, 57, Marçola, 61201631 Pires / DF",Construção
+EMP0131,Pastor,51.627.389/0001-30,(011) 8492 5276,"Passarela de Viana, 9, Floresta, 28645-673 Jesus / PA",Serviços Gerais
+EMP0132,Monteiro Lopes - EI,70.193.624/0001-58,0800-098-0812,"Lago Pimenta, 7, Vila São Dimas, 42553667 Casa Grande / GO",Serviços Gerais
+EMP0133,Sales Ltda.,29.604.531/0001-75,0900-409-1863,"Travessa Souza, 50, Itapoa, 88503-981 Rios / AP",Fornecimento de Alimentos
+EMP0134,Silva S.A.,17.602.894/0001-92,(061) 0207 2779,"Condomínio de da Cruz, 59, Lindéia, 88256979 Rezende / SP",Fornecimento de Alimentos
+EMP0135,da Conceição S.A.,20.195.738/0001-69,+55 11 8711-1703,"Viaduto Melina da Luz, 784, Vila São Geraldo, 42097-106 Vasconcelos do Oeste / BA",Consultoria
+EMP0136,Souza,23.716.459/0001-91,+55 11 9977-9225,"Fazenda de Pacheco, 17, Santo André, 05955755 Moura / PA",Construção
+EMP0137,Pereira - ME,87.619.403/0001-00,+55 71 7232-8387,"Via Davi Silveira, Corumbiara, 48855082 Lima Grande / PA",Transporte
+EMP0138,Albuquerque - ME,51.926.087/0001-63,+55 (084) 8131-7321,"Parque Maria Júlia Cavalcante, 263, São Bento, 90003259 Vargas Verde / MA",Fornecimento de Alimentos
+EMP0139,Correia S.A.,21.453.897/0001-89,41 8604-7535,"Vale Vieira, 53, Graça, 00078595 Cirino / MT",Tecnologia
+EMP0140,Moraes,18.023.756/0001-11,0300 564 9252,"Travessa Manuela Garcia, 10, Marieta 2ª Seção, 40177-955 Farias / MG",Fornecimento de Alimentos
+EMP0141,Aragão da Paz - EI,70.128.695/0001-77,+55 (051) 8196 6672,"Rodovia de Casa Grande, 14, Novo São Lucas, 83921842 da Cruz do Norte / PA",Construção
+EMP0142,Sá,45.196.203/0001-33,61 0916-9141,"Largo de Pires, 796, Conjunto Califórnia Ii, 88075-479 Ribeiro do Sul / PI",Tecnologia
+EMP0143,Siqueira - EI,73.268.105/0001-08,+55 (011) 6230 0001,"Distrito de Casa Grande, Xangri-Lá, 37619-453 Rocha / PE",Construção
+EMP0144,das Neves da Luz e Filhos,37.498.561/0001-72,+55 (021) 4133 8019,"Morro Almeida, Vale Do Jatoba, 26684775 Aragão / DF",Construção
+EMP0145,Azevedo,02.165.978/0001-39,0500-981-8077,"Praça Thomas Montenegro, 23, Vila Oeste, 31951-471 Cunha de Alves / PE",Saúde
+EMP0146,Peixoto,26.850.419/0001-26,11 1203 1204,"Fazenda Rios, 46, Varzea Da Palma, 35349957 da Paz / PB",Tecnologia
+EMP0147,Almeida - ME,31.297.546/0001-80,11 6903 0347,"Viaduto Sousa, 60, Vila Cemig, 71360-086 Mendonça do Campo / AP",Serviços Gerais
+EMP0148,Fonseca,69.081.753/0001-75,(021) 1225 1868,"Lagoa Sousa, 24, Vila Jardim Alvorada, 55676-719 Pimenta do Oeste / PI",Fornecimento de Alimentos
+EMP0149,Pires,16.072.589/0001-73,+55 (031) 5052-2366,"Viaduto Camargo, 4, Paulo Vi, 46825-978 Mendes de Goiás / PR",Transporte
+EMP0150,Caldeira,54.061.897/0001-92,+55 (061) 2041 4515,"Vila de Rios, 75, Santo Antônio, 98323057 Gomes / ES",Fornecimento de Alimentos

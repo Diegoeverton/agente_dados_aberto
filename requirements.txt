@@ -1,0 +1,6 @@
+openai
+streamlit
+faker
+pandas
+sqlalchemy
+python-dotenv

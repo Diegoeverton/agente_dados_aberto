@@ -1,0 +1,37 @@
+simulador_dados_abertos/
+│
+├── data/                             # Dados simulados (em CSV ou SQLite)
+│   ├── despesas.csv
+│   ├── receitas.csv
+│   └── licitacoes.csv
+│
+├── src/
+│   ├── __init__.py
+│   ├── data_generation/
+│   │   ├── __init__.py
+│   │   ├── gerar_despesas.py
+│   │   ├── gerar_receitas.py
+│   │   ├── gerar_licitacoes.py
+│   │   └── gerar_todos.py
+│   │
+│   ├── database/
+│   │   ├── __init__.py
+│   │   ├── db_connection.py          # Conexão SQLite
+│   │   ├── load_data.py              # Carrega CSV → Banco
+│   │   └── query_executor.py         # Executa queries SQL
+│   │
+│   ├── ai_agent/
+│   │   ├── __init__.py
+│   │   ├── openai_client.py          # Configuração do cliente OpenAI
+│   │   ├── prompt_templates.py       # Prompts base do agente
+│   │   ├── query_generator.py        # Gera SQL a partir do input do usuário
+│   │   └── query_interpreter.py      # Interpreta e ajusta resultados
+│   │
+│   └── ui/
+│       ├── __init__.py
+│       └── app_streamlit.py          # Interface principal do Streamlit
+│
+├── .env                              # Contém a API Key da OpenAI
+├── requirements.txt
+├── README.md
+└── main.py                           # Ponto de entrada do sistema
